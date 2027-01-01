@@ -37,3 +37,13 @@ Visit [staritfirm.com](https://staritfirm.com), or book a walkthrough and we wil
 ---
 
 Built by **StarIT Firm** — [staritfirm.com](https://staritfirm.com)
+
+
+[![Live](https://img.shields.io/badge/Live-staritfirm.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://staritfirm.com) ![Next.js](https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+
+## More from StarIT Firm
+
+- [Ummah Help](https://github.com/staritfirm/ummah-help-showcase) · [Live ↗](https://ummahhelp.com) — charitable fundraising platform
+- [StarChart Platform](https://github.com/staritfirm/starchart-platform-showcase) — real-time market charting
+- [NL Legal Guidance](https://github.com/staritfirm/nl-legal-guidance-showcase) — AI-assisted Dutch legal guidance
+- [Qatar Logistics ERP](https://github.com/staritfirm/qatar-logistics-erp-showcase) — logistics & workforce ERP
